@@ -1,0 +1,4 @@
+aiogram>=3.20,<4
+Pillow>=10.0
+fonttools>=4.40
+telethon>=1.34
